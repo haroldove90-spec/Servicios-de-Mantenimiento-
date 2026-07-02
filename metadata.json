@@ -1,0 +1,6 @@
+{
+  "name": "Gestor de Servicios de Mantenimiento",
+  "description": "Aplicación móvil multiplataforma para la gestión de servicios y técnicos de mantenimiento con roles de Administrador, Técnico en Campo y Cliente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
